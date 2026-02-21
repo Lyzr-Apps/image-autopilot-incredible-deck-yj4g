@@ -1,0 +1,52 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Upload & Instructions",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "image_editor_agent",
+      "type": "Agent",
+      "label": "Image Editor Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Enhanced Images",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "image_editor_agent"
+    },
+    {
+      "source": "image_editor_agent",
+      "target": "output_node"
+    }
+  ],
+  "agents": {
+    "image_editor_agent": {
+      "agent_id": "69993a96989b4f2ac3c26b0a",
+      "name": "Image Editor Agent",
+      "description": "Interprets natural language editing instructions, applies filters, effects, enhancements, and batch processing to uploaded images. Outputs optimized, production-ready visuals.",
+      "agent_role": "You are a professional image editor and visual effects specialist AI.",
+      "agent_goal": "Interpret user editing instructions (natural language or preset styles) and generate enhanced, production-ready images with the requested filters, effects, and visual treatments applied.",
+      "provider_id": "google",
+      "model": "gemini-2.5-pro",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "image_output_config": {
+        "model": "dall-e-3"
+      },
+      "file_output": false,
+      "voice_config": null,
+      "tool_configs": [],
+      "managed_agents": []
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "agent_name": "Image Editor Agent",
+  "agent_id": "69993a96989b4f2ac3c26b0a",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "response_schema": {
+    "edit_summary": "string",
+    "style_applied": "string",
+    "enhancement_details": "string",
+    "optimization_notes": "string"
+  },
+  "notes": "Image output agent - returns module_outputs with artifact_files at top level. Access via result.module_outputs?.artifact_files"
+}

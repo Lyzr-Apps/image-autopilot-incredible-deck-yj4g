@@ -1,0 +1,28 @@
+{
+  "agent_name": "Image Editor Agent",
+  "agent_id": "69993a96989b4f2ac3c26b0a",
+  "description": "Interprets natural language editing instructions, applies filters, effects, enhancements, and batch processing to uploaded images. Outputs optimized, production-ready visuals.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "edit_summary": "string",
+    "style_applied": "string",
+    "enhancement_details": "string",
+    "optimization_notes": "string"
+  },
+  "example_response": {
+    "edit_summary": "Summary of edits applied to the image",
+    "style_applied": "The style or effect that was applied",
+    "enhancement_details": "Detailed description of all enhancements made",
+    "optimization_notes": "Notes about image optimization and quality"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

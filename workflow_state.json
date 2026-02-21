@@ -1,0 +1,16 @@
+{
+  "agents": {
+    "image_editor_agent": {
+      "agent_id": "69993a96989b4f2ac3c26b0a",
+      "name": "Image Editor Agent",
+      "type": "image",
+      "model": "gemini-2.5-pro",
+      "provider": "google",
+      "image_output_config": {
+        "model": "dall-e-3"
+      }
+    }
+  },
+  "knowledge_bases": {},
+  "schedules": {}
+}
